@@ -1,0 +1,90 @@
+.logo img{
+    height: 55px;
+    width: 55px;
+    margin-right: 1rem;
+}
+
+.contents a{
+    text-decoration: none;
+    font-size: 1.15rem;
+    color: black;
+    padding: 20px;
+}
+
+.left-navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    min-height: 80px;
+    max-width: 150vw;
+    padding: 0 1rem;
+    box-sizing: border-box;
+    box-shadow: 1px 1px #F8F9FA;
+    border-bottom: 1px solid lightgray;
+    background-color:  #F8F9FA ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 100px;
+    margin-left: 30px;
+}
+
+.carousel.slide,
+.carousel-inner,
+.carousel-item img{
+    height: 480px;
+    width: 70rem;
+    max-height: 480px;
+    object-fit: auto;
+}
+
+.carousel-caption h5,
+.carousel-caption p {
+    color: #000 !important;
+}
+
+.carousel-item img{
+    opacity: 0.5;
+}
+
+
+.input-group-text img{
+    height: 2rem;
+    width: 2rem;
+} 
+
+.main_2{
+    display: flex;
+}
+
+.main_2 .card{
+    margin: 3rem 8rem 1rem 10rem;
+}
+
+.main_2 .main-img img{
+    height: 35rem;   
+    width: 35rem;
+}
+
+
+.main-3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.carousel.slide {
+    margin-left: 4rem;
+    margin: 0 auto;
+    display: block;
+}
+
+
